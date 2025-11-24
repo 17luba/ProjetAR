@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6399869781186703754}
   - component: {fileID: 6877134572325502474}
   - component: {fileID: 6410625393379703716}
+  - component: {fileID: 2955767851469422176}
   m_Layer: 0
   m_Name: pCone
   m_TagString: Untagged
@@ -83,6 +84,27 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &2955767851469422176
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 258148801520777542}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2281516855055187116
 GameObject:
   m_ObjectHideFlags: 0
@@ -92,6 +114,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1504839791564367382}
+  - component: {fileID: 1470893768727442231}
   m_Layer: 0
   m_Name: ice cream corne
   m_TagString: Untagged
@@ -108,11 +131,10 @@ Transform:
   m_GameObject: {fileID: 2281516855055187116}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.0239, y: 0.0838, z: -0.21}
+  m_LocalPosition: {x: -0.0239, y: 0.27, z: -0.21}
   m_LocalScale: {x: 0.1, y: 0.1, z: 0.1}
   m_ConstrainProportionsScale: 1
   m_Children:
-  - {fileID: 7287902429238828988}
   - {fileID: 8864846940880509601}
   - {fileID: 7683717045786453461}
   - {fileID: 8374317454452478111}
@@ -120,6 +142,33 @@ Transform:
   - {fileID: 6399869781186703754}
   m_Father: {fileID: 5719296671732873554}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!320 &1470893768727442231
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2281516855055187116}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 736e66b947439af4a95b65b04ec91f95, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -6917108593402675143, guid: 736e66b947439af4a95b65b04ec91f95, type: 2}
+    value: {fileID: 2955767851469422176}
+  - key: {fileID: 3706236931235050779, guid: 736e66b947439af4a95b65b04ec91f95, type: 2}
+    value: {fileID: 8380802500745700912}
+  - key: {fileID: 7476719337468049299, guid: 736e66b947439af4a95b65b04ec91f95, type: 2}
+    value: {fileID: 7337419727096759856}
+  - key: {fileID: -748015127944497807, guid: 736e66b947439af4a95b65b04ec91f95, type: 2}
+    value: {fileID: 8217846682286298753}
+  - key: {fileID: -1729077507917087657, guid: 736e66b947439af4a95b65b04ec91f95, type: 2}
+    value: {fileID: 6915055664760502343}
+  m_ExposedReferences:
+    m_References: []
 --- !u!1 &2336191056184449101
 GameObject:
   m_ObjectHideFlags: 0
@@ -131,6 +180,7 @@ GameObject:
   - component: {fileID: 7683717045786453461}
   - component: {fileID: 5928178268020600409}
   - component: {fileID: 49445979290625278}
+  - component: {fileID: 6915055664760502343}
   m_Layer: 0
   m_Name: pSphere4
   m_TagString: Untagged
@@ -147,7 +197,7 @@ Transform:
   m_GameObject: {fileID: 2336191056184449101}
   serializedVersion: 2
   m_LocalRotation: {x: -0.6504866, y: 0.2772493, z: 0.2772493, w: 0.6504866}
-  m_LocalPosition: {x: 0.221, y: 1.414, z: 0.62}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -203,6 +253,27 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &6915055664760502343
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2336191056184449101}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2580194875274838739
 GameObject:
   m_ObjectHideFlags: 0
@@ -387,6 +458,7 @@ GameObject:
   - component: {fileID: 8864846940880509601}
   - component: {fileID: 3464470845019564340}
   - component: {fileID: 8968518636021171844}
+  - component: {fileID: 8380802500745700912}
   m_Layer: 0
   m_Name: pSphere1
   m_TagString: Untagged
@@ -403,7 +475,7 @@ Transform:
   m_GameObject: {fileID: 3370597921031163863}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071067, y: -0.0000000026341789, z: -0.0000000026341784, w: 0.7071068}
-  m_LocalPosition: {x: 0.19758527, y: 0.95057625, z: 0.6441774}
+  m_LocalPosition: {x: 0.19758527, y: 0.9505762, z: 0.6441774}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -459,6 +531,27 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &8380802500745700912
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3370597921031163863}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &4756401623375388745
 GameObject:
   m_ObjectHideFlags: 0
@@ -470,6 +563,7 @@ GameObject:
   - component: {fileID: 1469166035974532934}
   - component: {fileID: 1807384523336943142}
   - component: {fileID: 7950966674542702083}
+  - component: {fileID: 8217846682286298753}
   m_Layer: 0
   m_Name: pSphere3
   m_TagString: Untagged
@@ -542,6 +636,27 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &8217846682286298753
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4756401623375388745}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6741219129761392118
 GameObject:
   m_ObjectHideFlags: 0
@@ -646,6 +761,7 @@ GameObject:
   - component: {fileID: 8374317454452478111}
   - component: {fileID: 4371975659726098067}
   - component: {fileID: 3951245177037306481}
+  - component: {fileID: 7337419727096759856}
   m_Layer: 0
   m_Name: pSphere2
   m_TagString: Untagged
@@ -718,90 +834,27 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!1 &8182431095774414812
-GameObject:
+--- !u!95 &7337419727096759856
+Animator:
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 7287902429238828988}
-  - component: {fileID: 3055642613150841941}
-  - component: {fileID: 6911760329475367954}
-  m_Layer: 0
-  m_Name: Cone
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &7287902429238828988
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8182431095774414812}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.000000030908623, y: 0.7071068, z: -0.7071068, w: 0.000000030908623}
-  m_LocalPosition: {x: 0.19758527, y: 0.85656506, z: 0.6441774}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1504839791564367382}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &3055642613150841941
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8182431095774414812}
-  m_Mesh: {fileID: -5491780849873737984, guid: 8c6aa00354647c84dae7ee92fc1639ec, type: 3}
---- !u!23 &6911760329475367954
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8182431095774414812}
+  m_GameObject: {fileID: 7874931417199664396}
   m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 59e1a59f38eacd947b10b10db96a1db4, type: 2}
-  - {fileID: -6436591170870349062, guid: 8c6aa00354647c84dae7ee92fc1639ec, type: 3}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &8217678723191796440
 GameObject:
   m_ObjectHideFlags: 0
