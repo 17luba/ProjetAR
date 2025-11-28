@@ -157,6 +157,7 @@ GameObject:
   - component: {fileID: 339247539}
   - component: {fileID: 339247538}
   - component: {fileID: 339247540}
+  - component: {fileID: 339247541}
   m_Layer: 0
   m_Name: VisualScripts
   m_TagString: Untagged
@@ -217,6 +218,8 @@ MonoBehaviour:
       UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"Materiel1","value":{"$content":6,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Material,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"Materiel2","value":{"$content":7,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Material,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"Materiel3","value":{"$content":8,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Material,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"currentGlassesTag","value":null,"typeHandle":{"Identification":"System.String,
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"currentMateriel","value":{"$content":9,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Material,
       UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
     _objectReferences:
     - {fileID: 377792200}
@@ -228,6 +231,7 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 246417f46aad7004493a0c68eaaa6805, type: 2}
     - {fileID: 2100000, guid: 9b7e80e430f5d0546849eff144715d69, type: 2}
     - {fileID: 2100000, guid: 53f1e38c1a857044dbd018b62172d616, type: 2}
+    - {fileID: 5561349426305759274, guid: fb8a0115d8814bd49b4609e9566545e8, type: 3}
 --- !u!114 &339247540
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -244,6 +248,22 @@ MonoBehaviour:
     _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
     _objectReferences:
     - {fileID: 11400000, guid: 8aba35ade7a290e42b23c660072d026c, type: 2}
+--- !u!114 &339247541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 339247536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _data:
+    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+    _objectReferences:
+    - {fileID: 11400000, guid: 67ba4480543d9204cb5f0dd75382af0d, type: 2}
 --- !u!1001 &377792199
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1227,22 +1247,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2644901018656362434, guid: 4a9af9d55d374234585a131334640413, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4590415994538389015, guid: 4a9af9d55d374234585a131334640413, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4590415994538389015, guid: 4a9af9d55d374234585a131334640413, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 5561349426305759274, guid: 0a840f06779b2ea45a882b3c57b12fb7, type: 3}
+      objectReference: {fileID: 2100000, guid: 736b2a0968b08294ca2e6af1cdb75632, type: 2}
     - target: {fileID: 5422121736591750244, guid: 4a9af9d55d374234585a131334640413, type: 3}
       propertyPath: m_Name
       value: GlassesGroup
       objectReference: {fileID: 0}
     - target: {fileID: 5422121736591750244, guid: 4a9af9d55d374234585a131334640413, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6793143629273690063, guid: 4a9af9d55d374234585a131334640413, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 8368722655750445499, guid: 66db053d8e9642a4380e91bc9d54e160, type: 3}
+      objectReference: {fileID: 2100000, guid: 736b2a0968b08294ca2e6af1cdb75632, type: 2}
     - target: {fileID: 6815016039180275064, guid: 4a9af9d55d374234585a131334640413, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1286,7 +1314,7 @@ PrefabInstance:
     - target: {fileID: 7710970407230270119, guid: 4a9af9d55d374234585a131334640413, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 8748892135801146194, guid: 66db053d8e9642a4380e91bc9d54e160, type: 3}
+      objectReference: {fileID: 2100000, guid: 736b2a0968b08294ca2e6af1cdb75632, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
